@@ -66,7 +66,7 @@ nav a:hover {
     border-radius: 4px;
 }
 
-/* Directory Layout Configurations */
+/* Directory Layout */
 .directory-controls {
     text-align: center;
     padding: 1rem;
@@ -85,30 +85,48 @@ nav a:hover {
     color: #ffffff;
 }
 
-/* Grid Layout Styling */
-#directory-container.grid {
+#directory-container.grid,
+.home-grid,
+.spotlight-grid,
+.join-layout,
+.thankyou-main {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-    gap: 1.5rem;
+    grid-template-columns: 1fr;
+    gap: 1.25rem;
     padding: 1rem;
 }
 
-.grid .member-card {
+#directory-container.grid {
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+}
+
+.grid .member-card,
+.card,
+.spotlight-card,
+.join-form,
+.join-card,
+.submission-summary {
     background-color: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 8px;
-    padding: 1.5rem;
-    text-align: center;
+    padding: 1.25rem;
     box-shadow: 0 4px 6px #cbd5e0;
 }
 
-.grid .member-card img {
-    max-height: 75px;
-    object-fit: contain;
-    margin-bottom: 1rem;
+.grid .member-card,
+.spotlight-card,
+.join-card {
+    text-align: center;
 }
 
-/* List Layout Styling */
+.grid .member-card img,
+.spotlight-card img {
+    max-height: 75px;
+    object-fit: contain;
+    margin: 0 auto 0.75rem auto;
+    display: block;
+}
+
 #directory-container.list {
     display: flex;
     flex-direction: column;
@@ -128,11 +146,7 @@ nav a:hover {
     display: none;
 }
 
-/* =========================================
-   HOME PAGE LAYOUT & COMPONENTS (MOBILE)
-   ========================================= */
-
-/* Scalable Hero Section */
+/* Hero Section */
 .hero {
     position: relative;
     width: 100%;
@@ -152,7 +166,7 @@ nav a:hover {
     bottom: 1rem;
     left: 1rem;
     right: 1rem;
-    background-color: rgba(26, 54, 93, 0.85); /* Matches header #1a365d */
+    background-color: #1a365d;
     color: #ffffff;
     padding: 1rem;
     border-radius: 8px;
@@ -164,38 +178,30 @@ nav a:hover {
     font-size: 1.4rem;
 }
 
-.cta-button {
+.cta-button,
+.join-form .submit-btn {
     display: inline-block;
-    background-color: #ecc94b; /* High-contrast gold CTA */
+    background-color: #ecc94b;
     color: #1a365d;
     font-weight: 700;
     text-decoration: none;
     padding: 0.65rem 1.25rem;
+    border: none;
     border-radius: 4px;
-    transition: background-color 0.2s ease;
+    cursor: pointer;
 }
 
-.cta-button:hover {
+.cta-button:hover,
+.join-form .submit-btn:hover {
     background-color: #f6e05e;
 }
 
-/* Events, Weather & Forecast Stacked Grid */
-.home-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.25rem;
-    padding: 1rem;
-}
-
-.card {
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 8px;
-    padding: 1.25rem;
-    box-shadow: 0 4px 6px #cbd5e0;
-}
-
-.card h2 {
+/* Headings & Sections */
+.card h2,
+.form-section h1,
+.thankyou-main h1,
+.membership-cards h2,
+dialog.membership-modal h3 {
     margin-top: 0;
     color: #1a365d;
     border-bottom: 2px solid #2b6cb0;
@@ -209,24 +215,29 @@ nav a:hover {
     border-bottom: 1px solid #e2e8f0;
 }
 
-.event-item:last-child {
+.event-item:last-child,
+#weather-forecast p:last-child,
+.submission-summary p:last-child {
     margin-bottom: 0;
     padding-bottom: 0;
     border-bottom: none;
 }
 
-.event-item h3 {
+.event-item h3,
+.join-card p {
     margin: 0 0 0.35rem 0;
     font-size: 1.05rem;
     color: #2b6cb0;
 }
 
-.event-item p {
-    margin: 0.25rem 0;
+.event-item p,
+.weather-main p,
+.spotlight-card p {
+    margin: 0.3rem 0;
     font-size: 0.95rem;
 }
 
-/* Weather Styling */
+/* Weather & Spotlights */
 .weather-main {
     display: flex;
     align-items: center;
@@ -239,62 +250,26 @@ nav a:hover {
     padding: 0.25rem;
 }
 
-.weather-main p {
-    margin: 0.25rem 0;
-}
-
-#weather-forecast p {
+#weather-forecast p,
+.submission-summary p {
     margin: 0.5rem 0;
     padding-bottom: 0.4rem;
     border-bottom: 1px solid #e2e8f0;
 }
 
-#weather-forecast p:last-child {
-    border-bottom: none;
-}
-
-/* Member Spotlights Section */
 .spotlights-section {
     padding: 0 1rem 1rem 1rem;
 }
 
+.spotlights-section h2,
+.spotlight-card h3,
+.join-card h3 {
+    color: #1a365d;
+    margin: 0 0 0.5rem 0;
+}
+
 .spotlights-section h2 {
     text-align: center;
-    color: #1a365d;
-    margin-bottom: 1rem;
-}
-
-.spotlight-grid {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 1.25rem;
-}
-
-.spotlight-card {
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 8px;
-    padding: 1.5rem;
-    text-align: center;
-    box-shadow: 0 4px 6px #cbd5e0;
-}
-
-.spotlight-card h3 {
-    margin: 0 0 0.5rem 0;
-    color: #1a365d;
-}
-
-.spotlight-card img {
-    display: block;
-    max-height: 75px;
-    max-width: 150px;
-    object-fit: contain;
-    margin: 0.75rem auto;
-}
-
-.spotlight-card p {
-    margin: 0.35rem 0;
-    font-size: 0.95rem;
 }
 
 .spotlight-card a {
@@ -314,50 +289,28 @@ nav a:hover {
     font-size: 0.8rem;
     font-weight: 700;
     text-transform: uppercase;
+    color: #1a365d;
 }
 
 .badge-gold {
     background-color: #ecc94b;
-    color: #1a365d;
 }
 
 .badge-silver {
     background-color: #cbd5e0;
-    color: #1a365d;
 }
 
-/* =========================================
-   JOIN & THANK YOU PAGE STYLES (MOBILE)
-   ========================================= */
-
+/* Join & Thank You Forms, Cards & Modals */
 .join-layout,
 .thankyou-main {
-    display: grid;
-    grid-template-columns: 1fr;
-    gap: 2rem;
     max-width: 1100px;
     margin: 0 auto;
-    padding: 1.25rem;
-}
-
-.form-section h1,
-.thankyou-main h1 {
-    color: #1a365d;
-    border-bottom: 2px solid #2b6cb0;
-    padding-bottom: 0.5rem;
-}
-
-.join-form {
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
-    border-radius: 8px;
-    padding: 1.5rem;
-    box-shadow: 0 4px 6px #cbd5e0;
+    gap: 2rem;
 }
 
 .join-form label {
     display: block;
-    margin-bottom: 1.1rem;
+    margin-bottom: 1rem;
     font-weight: 700;
     color: #1a365d;
 }
@@ -371,9 +324,8 @@ nav a:hover {
     margin-top: 0.35rem;
     border: 1px solid #cbd5e0;
     border-radius: 4px;
-    font-family: 'Roboto', sans-serif;
+    font-family: inherit;
     font-size: 1rem;
-    color: #333333;
     background-color: #f7f9fa;
     box-sizing: border-box;
 }
@@ -386,7 +338,6 @@ nav a:hover {
     background-color: #ffffff;
 }
 
-/* Accessibility & Visual Validation Cues */
 .join-form input:required {
     border-left: 5px solid #c53030;
 }
@@ -395,32 +346,15 @@ nav a:hover {
     border-left: 5px solid #2f855a;
 }
 
-.submit-btn {
-    background-color: #ecc94b !important;
-    color: #1a365d !important;
-    border: none !important;
-    font-weight: 700;
-    cursor: pointer;
+.join-form .submit-btn {
+    width: 100%;
     margin-top: 0.75rem;
-    transition: background-color 0.2s ease;
 }
 
-.submit-btn:hover {
-    background-color: #f6e05e !important;
-}
-
-/* Membership Level Cards & Initial Load Animation */
 .membership-cards {
     display: flex;
     flex-direction: column;
     gap: 1.25rem;
-}
-
-.membership-cards h2 {
-    color: #1a365d;
-    border-bottom: 2px solid #2b6cb0;
-    padding-bottom: 0.5rem;
-    margin-bottom: 0.25rem;
 }
 
 @keyframes cardEntrance {
@@ -435,29 +369,11 @@ nav a:hover {
 }
 
 .join-card {
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
     border-top: 5px solid #1a365d;
-    border-radius: 8px;
-    padding: 1.25rem;
-    text-align: center;
-    box-shadow: 0 4px 6px #cbd5e0;
     opacity: 0;
     animation: cardEntrance 0.6s ease-out forwards;
 }
 
-.join-card h3 {
-    margin: 0 0 0.5rem 0;
-    color: #1a365d;
-}
-
-.join-card p {
-    margin: 0 0 1rem 0;
-    color: #2b6cb0;
-    font-weight: 700;
-}
-
-/* Tier-specific top border accents */
 .card-1 { animation-delay: 0.1s; border-top-color: #2b6cb0; }
 .card-2 { animation-delay: 0.25s; border-top-color: #b7791f; }
 .card-3 { animation-delay: 0.4s; border-top-color: #718096; }
@@ -470,11 +386,9 @@ nav a:hover {
     border: none;
     border-radius: 4px;
     padding: 0.6rem 1.2rem;
-    font-family: 'Roboto', sans-serif;
+    font-family: inherit;
     font-weight: 700;
-    font-size: 0.95rem;
     cursor: pointer;
-    transition: background-color 0.2s ease;
 }
 
 .modal-btn:hover,
@@ -482,7 +396,6 @@ nav a:hover {
     background-color: #2b6cb0;
 }
 
-/* Modals */
 dialog.membership-modal {
     border: none;
     border-top: 6px solid #1a365d;
@@ -490,46 +403,19 @@ dialog.membership-modal {
     padding: 1.5rem;
     max-width: 450px;
     width: 90%;
-    color: #333333;
-    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
-}
+    box-shadow: 0 10px 25px #2d3748;
 
-dialog.membership-modal h3 {
-    margin-top: 0;
-    color: #1a365d;
-    border-bottom: 2px solid #2b6cb0;
-    padding-bottom: 0.5rem;
-}
-
-dialog.membership-modal ul {
-    padding-left: 1.25rem;
-    line-height: 1.6;
 }
 
 dialog::backdrop {
-    background: rgba(26, 54, 93, 0.65);
+    background-color: #1a365d;
 }
 
-/* Thank You Confirmation Box */
 .submission-summary {
-    background-color: #ffffff;
-    border: 1px solid #e2e8f0;
     border-left: 6px solid #ecc94b;
-    border-radius: 8px;
-    padding: 1.5rem;
-    box-shadow: 0 4px 6px #cbd5e0;
 }
 
-.submission-summary p {
-    margin: 0.65rem 0;
-    padding-bottom: 0.5rem;
-    border-bottom: 1px solid #e2e8f0;
-}
-
-.submission-summary p:last-child {
-    border-bottom: none;
-}
-
+/* Footer */
 footer {
     background-color: #2d3748;
     color: #edf2f7;

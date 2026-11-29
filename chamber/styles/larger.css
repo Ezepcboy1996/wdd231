@@ -1,71 +1,58 @@
-/* Tablet & Desktop Refinements */
 @media screen and (min-width: 768px) {
-  .join-layout {
-    grid-template-columns: 2fr 1fr;
-    align-items: start;
-  }
-}
-
     header {
         display: flex;
         justify-content: space-between;
         align-items: center;
+        padding: 1rem 2rem;
+    }
+
+    #menu-toggle {
+        display: none;
     }
 
     nav ul {
         display: flex;
         flex-direction: row;
-        gap: 1.5rem;
         margin: 0;
+        gap: 1.5rem;
     }
 
-    /* Horizontal List formatting on desktop layouts */
     .list .member-card {
         flex-direction: row;
         justify-content: space-between;
         align-items: center;
-        text-align: left;
-    }
-
-    .list .member-card img {
-        display: block;
-        height: 40px;
-    }
-
-    /* =========================================
-       HOME PAGE DESKTOP LAYOUT
-       ========================================= */
-    .home-main {
-        max-width: 1200px;
-        margin: 0 auto;
     }
 
     .hero-overlay {
-        left: 2rem;
-        right: auto;
+        left: auto;
+        right: 2rem;
         bottom: 2rem;
-        max-width: 450px;
+        max-width: 420px;
         text-align: left;
-        padding: 1.5rem;
     }
 
     .hero-overlay h1 {
-        font-size: 1.85rem;
+        font-size: 1.75rem;
     }
 
-    /* 3-Column Grid: Events (wider), Current Weather, and 3-Day Forecast */
     .home-grid {
         grid-template-columns: 2fr 1fr 1fr;
     }
 
-    /* 3-Column Grid for Gold & Silver Member Spotlights */
     .spotlight-grid {
         grid-template-columns: repeat(3, 1fr);
+    }
+
+    .join-layout {
+        grid-template-columns: 2fr 1fr;
+        align-items: start;
     }
 
     footer {
         display: flex;
         justify-content: space-between;
+        align-items: center;
         text-align: left;
+        padding: 1.5rem 2rem;
     }
 }

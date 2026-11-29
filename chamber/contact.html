@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <title>Contact Us | Community Chamber of Commerce</title>
+    <meta name="description" content="Get in touch with the Community Chamber of Commerce in Abia State, Nigeria. Find our office address, phone number, hours, and send us an inquiry.">
+    <meta name="author" content="Eze Chibueze Prosper">
+    
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+    <meta property="og:title" content="Community Chamber of Commerce - Contact Us">
+    <meta property="og:description" content="Reach out to the Community Chamber of Commerce for business support, membership inquiries, and local partnerships.">
+    <meta property="og:image" content="https://github.io">
+    <meta property="og:url" content="https://github.io">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script src="scripts/join.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <img src="images/logo.jpg" alt="Chamber Logo" class="logo">
+            <span class="site-title">Community Chamber</span>
+        </div>
+        <button id="menu-toggle" aria-label="Toggle Menu">☰</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Directory</a></li>
+                <li><a href="join.html">Join</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="join-layout">
+        <section class="form-section">
+            <h1>Contact the Chamber</h1>
+            <form method="get" action="thankyou.html" class="join-form">
+                <label title="Enter your first name">
+                    First Name*
+                    <input type="text" name="firstName" title="Your First Name" autocomplete="given-name" required>
+                </label>
+
+                <label title="Enter your last name">
+                    Last Name*
+                    <input type="text" name="lastName" title="Your Last Name" autocomplete="family-name" required>
+                </label>
+
+                <label title="Enter your email address">
+                    Email Address*
+                    <input type="email" name="email" title="Your Email Address" autocomplete="email" placeholder="example@domain.com" required>
+                </label>
+
+                <label title="Enter your phone number">
+                    Mobile Phone*
+                    <input type="tel" name="phone" title="Your Mobile Phone" autocomplete="tel" required>
+                </label>
+
+                <label title="Enter your business or organization name">
+                    Business / Organization Name*
+                    <input type="text" name="organization" title="Business or Organization Name" autocomplete="organization" required>
+                </label>
+
+                <label title="Write your message or question">
+                    Message / Inquiry
+                    <textarea name="message" title="Your Message" rows="4" required></textarea>
+                </label>
+
+                <input type="hidden" name="timestamp" id="timestamp">
+                <input type="submit" value="Send Message" class="submit-btn">
+            </form>
+        </section>
+
+        <section class="membership-cards">
+            <h2>Office Information</h2>
+            
+            <div class="join-card card-1">
+                <h3>Headquarters Address</h3>
+                <p>100 Chamber Ogbor-Hill, City Centre, Abia State, Nigeria</p>
+            </div>
+
+            <div class="join-card card-2">
+                <h3>Phone &amp; Email</h3>
+                <p>(+234) 905-550-100</p>
+                <p>info@chamber.org</p>
+            </div>
+
+            <div class="join-card card-3">
+                <h3>Office Hours</h3>
+                <p>Monday – Friday: 8:00 AM – 5:00 PM WAT</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p><strong>Community Chamber of Commerce: Abia State, Nigeria</strong></p>
+            <p>100 Chamber Ogbor-Hill, City Centre</p>
+            <p>Phone: (+234) 905-550-100 | info@chamber.org</p>
+        </div>
+        <div class="footer-dev">
+            <p>&copy; <span id="current-year"></span> | Eze Chibueze Prosper | WDD 231</p>
+            <p>Last Modified: <span id="last-modified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>
