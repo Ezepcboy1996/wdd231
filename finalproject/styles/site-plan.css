@@ -1,0 +1,178 @@
+:root {
+    --primary-color: #0b3d2e;
+    --accent-color: #d97706;
+    --bg-color: #f4f7f5;
+    --surface-color: #ffffff;
+    --text-color: #1f2933;
+    --border-color: #d1ddd7;
+    --heading-font: 'Montserrat', sans-serif;
+    --body-font: 'Open Sans', sans-serif;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--body-font);
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    line-height: 1.6;
+}
+
+header {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    text-align: center;
+    padding: 2rem 1rem;
+    border-bottom: 5px solid var(--accent-color);
+}
+
+header h1 {
+    font-family: var(--heading-font);
+    margin: 0 0 0.4rem 0;
+    font-size: 1.9rem;
+}
+
+.subtitle {
+    margin: 0;
+    font-weight: 600;
+    color: var(--bg-color);
+}
+
+main {
+    max-width: 960px;
+    margin: 1.5rem auto;
+    padding: 0 1rem;
+    display: grid;
+    gap: 1.5rem;
+}
+
+.plan-card {
+    background-color: var(--surface-color);
+    border: 1px solid var(--border-color);
+    border-left: 6px solid var(--accent-color);
+    border-radius: 8px;
+    padding: 1.5rem;
+}
+
+.plan-card h2 {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    margin-top: 0;
+    padding-bottom: 0.4rem;
+    border-bottom: 2px solid var(--accent-color);
+    font-size: 1.35rem;
+}
+
+code {
+    background-color: var(--bg-color);
+    color: var(--primary-color);
+    padding: 0.15rem 0.4rem;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+/* Color Swatches */
+.color-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.color-swatch {
+    padding: 1rem;
+    border-radius: 6px;
+    border: 1px solid var(--border-color);
+}
+
+.color-swatch strong,
+.color-swatch span {
+    display: block;
+    font-family: var(--heading-font);
+}
+
+.swatch-primary {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+}
+
+.swatch-secondary {
+    background-color: var(--accent-color);
+    color: var(--surface-color);
+}
+
+.swatch-bg {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+.swatch-text {
+    background-color: var(--text-color);
+    color: var(--surface-color);
+}
+
+/* Typography Samples */
+.font-sample-heading {
+    display: inline-block;
+    font-family: var(--heading-font);
+    font-weight: 700;
+    font-size: 1.15rem;
+    color: var(--primary-color);
+    margin-top: 0.25rem;
+}
+
+.font-sample-body {
+    display: inline-block;
+    font-family: var(--body-font);
+    margin-top: 0.25rem;
+}
+
+/* Wireframes */
+.wireframe-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    margin-top: 1rem;
+}
+
+.wireframe-box {
+    margin: 0;
+    padding: 1rem;
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    background-color: var(--bg-color);
+    text-align: center;
+}
+
+.wireframe-box figcaption {
+    font-family: var(--heading-font);
+    color: var(--primary-color);
+    margin-bottom: 0.75rem;
+}
+
+.wireframe-box img {
+    max-width: 100%;
+    height: auto;
+    border: 1px solid var(--text-color);
+    background-color: var(--surface-color);
+}
+
+footer {
+    background-color: var(--primary-color);
+    color: var(--surface-color);
+    text-align: center;
+    padding: 1.25rem;
+    margin-top: 2rem;
+    border-top: 4px solid var(--accent-color);
+}
+
+@media screen and (min-width: 768px) {
+    .wireframe-grid {
+        grid-template-columns: 1fr 2fr;
+        align-items: start;
+    }
+}
