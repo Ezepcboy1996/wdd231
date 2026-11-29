@@ -1,8 +1,10 @@
 /* Tablet & Desktop Refinements */
-@media only screen and (min-width: 48rem) {
-    #menu-toggle {
-        display: none;
-    }
+@media screen and (min-width: 768px) {
+  .join-layout {
+    grid-template-columns: 2fr 1fr;
+    align-items: start;
+  }
+}
 
     header {
         display: flex;
