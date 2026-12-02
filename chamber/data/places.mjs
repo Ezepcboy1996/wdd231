@@ -9,7 +9,7 @@ export const places = [
     name: "Azumini Blue River",
     address: "Azumini Town, Ukwa East LGA, Abia State",
     description: "Renowned for its crystal-clear sapphire waters, white sandy riverbanks, canoe rides, and peaceful picnic spots along the Abia-Akwa Ibom border.",
-    image: "images/azumini.webp"
+    image: "images/azumini_blue.webp"
   },
   {
     name: "Arochukwu Long Juju Slave Route",
