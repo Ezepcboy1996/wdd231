@@ -9,16 +9,13 @@
             "card7 card8";
     }
 
-    /* Normal state when cursor is NOT over the image */
+    /* Image hover effect enabled on medium & large viewports only */
     .discover-card img {
-        filter: grayscale(0%) brightness(100%);
-        transform: scale(1);
         transition: transform 0.35s ease, filter 0.35s ease;
     }
 
-    /* Clear color/zoom change ONLY when cursor hovers over the image */
     .discover-card figure:hover img {
-        transform: scale(1.07);
-        filter: grayscale(90%) contrast(120%);
+        transform: scale(1.06);
+        filter: brightness(1.08) contrast(1.05);
     }
 }
