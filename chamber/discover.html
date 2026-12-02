@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Discover Abia | Community Chamber of Commerce</title>
+    <meta name="description" content="Explore key landmarks, cultural heritage sites, commercial centers, and demographics in Abia State, Nigeria.">
+    <meta name="author" content="Eze Chibueze Prosper">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+    <meta property="og:title" content="Community Chamber of Commerce - Discover Abia">
+    <meta property="og:description" content="Discover business opportunities, tourism landmarks, and community highlights across Abia State.">
+    <meta property="og:image" content="https://github.io">
+    <meta property="og:url" content="https://github.io">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/medium.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script type="module" src="scripts/discover.js"></script>
+</head>
+<body>
+
+    <header>
+        <div class="logo-area">
+            <img src="images/logo.jpg" alt="Chamber Logo" class="logo" width="50" height="50">
+            <span class="site-title">Community Chamber</span>
+        </div>
+        <button id="menu-toggle" aria-label="Toggle Menu">☰</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="directory.html">Directory</a></li>
+                <li><a href="discover.html" class="active">Discover</a></li>
+                <li><a href="join.html">Join</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="discover-main">
+        <h1>Discover Abia State</h1>
+
+        <!-- Visitor Message Banner (localStorage) -->
+        <aside id="visitor-message" class="visitor-banner" aria-live="polite"></aside>
+
+        <!-- Regional Demographics & Highlights -->
+        <section class="card demographics-box">
+            <h2>Abia State at a Glance</h2>
+            <p>Known as <strong>"God's Own State"</strong>, Abia is Southeastern Nigeria's manufacturing, leathercraft, and commercial powerhouse—anchored by the industrial hub of <strong>Aba</strong> and the administrative capital of <strong>Umuahia</strong>. With over 4 million residents, major agricultural output in palm oil and cocoa, and vibrant SME clusters, Abia offers prime opportunities for trade and investment.</p>
+        </section>
+
+        <!-- 8 Named Grid-Area Cards Container -->
+        <section id="discover-grid" class="discover-grid" aria-label="Points of Interest in Abia State"></section>
+
+        <!-- Optional Details Modal for "Learn More" Button -->
+        <dialog id="place-modal" class="membership-modal">
+            <div id="place-modal-body"></div>
+            <button type="button" id="close-place-modal" class="close-modal">Close</button>
+        </dialog>
+    </main>
+
+    <footer>
+        <div class="footer-info">
+            <p><strong>Community Chamber of Commerce: Abia State, Nigeria</strong></p>
+            <p>100 Chamber Ogbor-Hill, City Centre</p>
+            <p>Phone: (+234) 905-550-100 | info@chamber.org</p>
+        </div>
+        <div class="footer-dev">
+            <p>&copy; <span id="current-year"></span> | Eze Chibueze Prosper | WDD 231</p>
+            <p>Last Modified: <span id="last-modified"></span></p>
+        </div>
+    </footer>
+
+</body>
+</html>
