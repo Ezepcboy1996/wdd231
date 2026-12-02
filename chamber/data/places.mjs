@@ -20,7 +20,7 @@ export const places = [
   {
     name: "Ariaria International Market",
     address: "Faulks Road, Ariaria, Aba, Abia State",
-    description: "One of West Africa's largest open-air commercial hubs, famous nationwide for handcrafted leather footwear, textiles, and wholesale trade.",
+    description: "One of West Africa's largest open-air for commercial hubs, famous nationwide for handcrafted leather footwear, textiles, and wholesale trade.",
     image: "images/ariaria market.webp"
   },
   {
