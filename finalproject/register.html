@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Igbo Tech &amp; Innovation Hub</title>
+    <meta name="description" content="Register as a developer, startup founder, mentor, or hub partner in the Igbo Tech & Innovation Hub network.">
+    <meta name="author" content="Eze Chibueze Prosper">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+    <meta property="og:title" content="Igbo Tech & Innovation Hub - Register">
+    <meta property="og:description" content="Join Anambra's growing community of software engineers, tech founders, and digital innovators.">
+    <meta property="og:image" content="https://ezepcboy1996.github.io/wdd231/finalproject/images/tech-hub.webp">
+    <meta property="og:url" content="https://ezepcboy1996.github.io/wdd231/finalproject/index.html">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script type="module" src="scripts/home.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <img src="images/logo.webp" alt="Igbo Tech Hub Logo" width="44" height="44">
+            <span class="site-title">Igbo Tech Hub</span>
+        </div>
+        <button id="menu-toggle" aria-label="Toggle Menu">☰</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="hubs.html">Hubs</a></li>
+                <li><a href="register.html" class="active">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="register-layout">
+        <section class="reg-form">
+            <h1>Join the Tech Network</h1>
+            <form method="get" action="thankyou.html">
+                <label>
+                    Full Name*
+                    <input type="text" name="fullName" autocomplete="name" required>
+                </label>
+
+                <label>
+                    Email Address*
+                    <input type="email" name="email" autocomplete="email" placeholder="developer@example.com" required>
+                </label>
+
+                <label>
+                    City / LGA*
+                    <input type="text" name="city" placeholder="e.g., Awka, Onitsha, Nnewi" required>
+                </label>
+
+                <label>
+                    Membership Track*
+                    <select name="track" required>
+                        <option value="" disabled selected>Select your track...</option>
+                        <option value="Student Developer">Student Developer (Free)</option>
+                        <option value="Startup Founder">Startup Founder</option>
+                        <option value="Tech Mentor">Tech Mentor / Instructor</option>
+                        <option value="Hub Partner">Innovation Hub Partner</option>
+                    </select>
+                </label>
+
+                <label>
+                    Startup / School / Organization
+                    <input type="text" name="organization" autocomplete="organization">
+                </label>
+
+                <label>
+                    Project Goals or Skills
+                    <textarea name="goals" rows="4"></textarea>
+                </label>
+
+                <input type="submit" value="Complete Registration" class="submit-btn">
+            </form>
+        </section>
+
+        <aside class="card">
+            <h2>Member Benefits</h2>
+            <ul>
+                <li>Access to 15+ partner co-working spaces across Anambra</li>
+                <li>Invitations to monthly DevFest meetups and hackathons</li>
+                <li>Startup mentorship and investor demo-day pitching</li>
+                <li>Discounted bootcamp cohorts in Web, Cloud, and AI</li>
+            </ul>
+        </aside>
+    </main>
+
+    <footer>
+        <div>
+            <p><strong>Igbo Tech &amp; Innovation Hub</strong> — Awka, Anambra State, Nigeria</p>
+            <p><a href="attributions.html">Resource Attributions</a> | <a href="https://youtube.com" target="_blank" rel="noopener">Project Demo Video</a></p>
+        </div>
+        <div>
+            <p>&copy; <span id="current-year"></span> | Eze Chibueze Prosper | WDD 231</p>
+            <p>Last Modified: <span id="last-modified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>

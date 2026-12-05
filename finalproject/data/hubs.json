@@ -1,0 +1,152 @@
+[
+  {
+    "id": 1,
+    "name": "Awka Innovation & Tech Hub",
+    "city": "Awka",
+    "category": "Co-working",
+    "focus": "Software Engineering & Cloud",
+    "fee": "₦15,000 / month",
+    "address": "42 Zik Avenue, Awka, Anambra State",
+    "description": "High-speed fiber workspace with 24/7 solar backup power, developer meetups, and startup mentorship in Awka."
+  },
+  {
+    "id": 2,
+    "name": "Onitsha Digital Commerce Lab",
+    "city": "Onitsha",
+    "category": "Incubator",
+    "focus": "E-Commerce & FinTech",
+    "fee": "₦20,000 / month",
+    "address": "18 New Market Road, Onitsha, Anambra State",
+    "description": "Helps merchants and young founders build payment, logistics, and digital storefront tools for Southeast commerce."
+  },
+  {
+    "id": 3,
+    "name": "Nnewi Industrial Tech Center",
+    "city": "Nnewi",
+    "category": "Bootcamp",
+    "focus": "Hardware, IoT & Embedded Systems",
+    "fee": "₦45,000 / cohort",
+    "address": "10 Bank Road, Umudim, Nnewi, Anambra State",
+    "description": "Hands-on training center bridging Nnewi's manufacturing ecosystem with robotics, CAD, and industrial IoT."
+  },
+  {
+    "id": 4,
+    "name": "Unizik Developer Student Studio",
+    "city": "Awka",
+    "category": "Bootcamp",
+    "focus": "Frontend & Mobile Web Development",
+    "fee": "Free for Students",
+    "address": "Temp Site Junction, Ifite-Awka, Anambra State",
+    "description": "Peer-led coding bootcamps, weekend hackathons, and open-source sprints for university students in Awka."
+  },
+  {
+    "id": 5,
+    "name": "Oko Polytechnic Software Foundry",
+    "city": "Oko",
+    "category": "Bootcamp",
+    "focus": "Full-Stack JavaScript & Python",
+    "fee": "₦25,000 / cohort",
+    "address": "Polytechnic Road, Oko, Orumba North, Anambra",
+    "description": "Practical web application training and internship placement program serving students across Orumba."
+  },
+  {
+    "id": 6,
+    "name": "Niger Bridge Startup Commons",
+    "city": "Onitsha",
+    "category": "Co-working",
+    "focus": "Remote Work & UI/UX Design",
+    "fee": "₦12,000 / month",
+    "address": "5 Bridge Head Plaza, Onitsha, Anambra State",
+    "description": "Quiet air-conditioned co-working desks, podcast studio, and weekly design critique sessions."
+  },
+  {
+    "id": 7,
+    "name": "Anambra Women in Tech Academy",
+    "city": "Awka",
+    "category": "Bootcamp",
+    "focus": "Data Analytics & Product Management",
+    "fee": "Scholarship / Free",
+    "address": "14 Aroma Junction, Enugu-Onitsha Expressway, Awka",
+    "description": "Empowering female founders and analysts through cohort-based SQL, Python, and product strategy workshops."
+  },
+  {
+    "id": 8,
+    "name": "Anaedo Makers & Robotics Garage",
+    "city": "Nnewi",
+    "category": "Incubator",
+    "focus": "Clean Energy & Hardware Prototyping",
+    "fee": "₦30,000 / month",
+    "address": "27 Igwe Orizu Road, Nnewi, Anambra State",
+    "description": "3D printing, solar inverter testing lab, and seed funding pitch nights for hardware entrepreneurs."
+  },
+  {
+    "id": 9,
+    "name": "Ekwulobia Digital Skills Hub",
+    "city": "Ekwulobia",
+    "category": "Bootcamp",
+    "focus": "Digital Marketing & Web Design",
+    "fee": "₦18,000 / cohort",
+    "address": "9 Oko-Ekwulobia Road, Aguata, Anambra State",
+    "description": "Equips local SMEs and youth in Aguata with responsive web design, SEO, and online storefront skills."
+  },
+  {
+    "id": 10,
+    "name": "GRA Cloud & Cybersecurity Lab",
+    "city": "Onitsha",
+    "category": "Incubator",
+    "focus": "Cybersecurity & DevOps",
+    "fee": "₦35,000 / month",
+    "address": "22 Ridge Road, GRA, Onitsha, Anambra State",
+    "description": "Cloud architecture mentorship, Linux server administration labs, and enterprise security consulting."
+  },
+  {
+    "id": 11,
+    "name": "Udoka Tech Founders Lounge",
+    "city": "Awka",
+    "category": "Co-working",
+    "focus": "SaaS & Startup Incubation",
+    "fee": "₦22,000 / month",
+    "address": "7 Udoka Housing Estate, Awka, Anambra State",
+    "description": "Private team offices, legal registration clinics, and angel investor demo days for early-stage startups."
+  },
+  {
+    "id": 12,
+    "name": "Ihiala AgriTech Innovation Center",
+    "city": "Ihiala",
+    "category": "Incubator",
+    "focus": "AgriTech & Supply Chain Software",
+    "fee": "₦15,000 / month",
+    "address": "31 Onitsha-Owerri Road, Ihiala, Anambra State",
+    "description": "Builds mobile crop-tracking, cold-chain logistics, and market-price SMS tools for Anambra farmers."
+  },
+  {
+    "id": 13,
+    "name": "Nkpor Creative & Media Tech Hub",
+    "city": "Nkpor",
+    "category": "Co-working",
+    "focus": "3D Animation, Game Dev & Web",
+    "fee": "₦14,000 / month",
+    "address": "16 Limca Road, Nkpor, Idemili North, Anambra",
+    "description": "High-GPU workstations, motion graphics training, and interactive web storytelling labs."
+  },
+  {
+    "id": 14,
+    "name": "Uli Engineering & AI Collective",
+    "city": "Uli",
+    "category": "Bootcamp",
+    "focus": "Machine Learning & Python",
+    "fee": "₦20,000 / cohort",
+    "address": "University Road, Uli, Ihiala LGA, Anambra",
+    "description": "Applied artificial intelligence study groups, Igbo NLP datasets, and predictive modeling workshops."
+  },
+  {
+    "id": 15,
+    "name": "Amawbia Civic Tech & Open Data Hub",
+    "city": "Awka",
+    "category": "Incubator",
+    "focus": "Civic Tech & GovTech Solutions",
+    "fee": "Free Membership",
+    "address": "3 Governor's Road, Amawbia, Awka South, Anambra",
+    "description": "Collaborates with local communities to build open public-service portals, mapping tools, and health directories."
+  }
+]

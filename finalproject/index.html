@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Igbo Tech &amp; Innovation Hub</title>
+    <meta name="description" content="Discover tech hubs, coding bootcamps, startup incubators, and developer events across Anambra State, Nigeria.">
+    <meta name="author" content="Eze Chibueze Prosper">
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+
+    <meta property="og:title" content="Igbo Tech & Innovation Hub - Home">
+    <meta property="og:description" content="Connecting developers, startups, and innovation hubs across Anambra State.">
+    <meta property="og:image" content="https://ezepcboy1996.github.io/wdd231/finalproject/images/tech-hub.webp">
+    <meta property="og:url" content="https://ezepcboy1996.github.io/wdd231/finalproject/index.html">
+    <meta property="og:type" content="website">
+
+    <link rel="preconnect" href="https://googleapis.com">
+    <link rel="preconnect" href="https://gstatic.com" crossorigin>
+    <link href="https://googleapis.com" rel="stylesheet">
+
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/small.css">
+    <link rel="stylesheet" href="styles/larger.css">
+    <script type="module" src="scripts/home.js"></script>
+</head>
+<body>
+    <header>
+        <div class="logo-area">
+            <img src="images/logo.webp" alt="Igbo Tech Hub Logo" width="44" height="44">
+            <span class="site-title">Igbo Tech Hub</span>
+        </div>
+        <button id="menu-toggle" aria-label="Toggle Menu">☰</button>
+        <nav id="nav-menu">
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="hubs.html">Hubs</a></li>
+                <li><a href="register.html">Register</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero">
+            <img src="images/tech-hub.webp" alt="Developers collaborating in Anambra tech hub" width="1100" height="420">
+            <div class="hero-overlay">
+                <h1>Building Anambra's Digital Future</h1>
+                <p>Explore verified tech hubs, software bootcamps, and co-working spaces across Awka, Onitsha, and Nnewi.</p>
+                <a href="hubs.html" class="cta-btn">Explore 15+ Tech Hubs</a>
+            </div>
+        </section>
+
+        <section class="home-grid">
+            <div class="card">
+                <h2>Our Mission</h2>
+                <p>Igbo Tech &amp; Innovation Hub connects software developers, hardware makers, and small business owners across Anambra State with reliable co-working spaces, mentorship, and practical coding cohorts.</p>
+            </div>
+            <div class="card">
+                <h2>Upcoming Community Events</h2>
+                <p><strong>Anambra DevFest Meetup:</strong> December 12, 2026 — Awka Innovation Hub</p>
+                <p><strong>SME E-Commerce Clinic:</strong> December 19, 2026 — Onitsha Digital Lab</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Featured Innovation Hubs</h2>
+            <div id="featured-hubs" class="hubs-grid"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div>
+            <p><strong>Igbo Tech &amp; Innovation Hub</strong> — Awka, Anambra State, Nigeria</p>
+            <p><a href="attributions.html">Resource Attributions</a> | <a href="https://youtube.com" target="_blank" rel="noopener">Project Demo Video</a></p>
+        </div>
+        <div>
+            <p>&copy; <span id="current-year"></span> | Eze Chibueze Prosper | WDD 231</p>
+            <p>Last Modified: <span id="last-modified"></span></p>
+        </div>
+    </footer>
+</body>
+</html>
